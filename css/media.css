@@ -1,0 +1,105 @@
+@media only screen and (min-width: 640px) {
+    .logo h2 {
+        font-size: 22px;
+    }
+
+    .nav ul li a {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+    .nav .icon {
+        font-size: 18px;
+    }
+
+    .btn {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .gallery-images {
+        column-count: 2;
+        column-gap: 10px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+
+    .chef-card {
+        width: calc(50% - 20px);
+    }
+
+    .footer .container {
+        flex-wrap: nowrap;
+    }
+}
+
+@media only screen and (min-width: 1024px) {
+
+    .logo h2 {
+        font-size: 24px;
+    }
+
+    .nav ul li a {
+        font-size: 16px;
+        margin-left: 10px;
+    }
+
+    .nav .icon {
+        font-size: 20px;
+    }
+
+    .hero .container {
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 30px;
+    }
+
+    .hero .image {
+        width: 40%;
+        order: 99;
+    }
+
+    .hero .hero-content {
+        width: 60%;
+        text-align: start;
+        max-width: 400px;
+    }
+
+    .btn {
+        flex-direction: row;
+        gap: 20px;
+        justify-content: flex-start;
+    }
+
+    .btn1 {
+        border-radius: 0 20px 20px 20px;
+        font-size: 17px;
+    }
+
+    .btn2 {
+        font-size: 17px;
+    }
+
+    .chef-card {
+        width: 30%;
+    }
+
+    .gallery-images {
+        column-count: 3;
+        column-gap: 20px;
+    }
+
+    .footer .container {
+        flex-direction: row;
+    }
+
+    .contact-cards {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media only screen and (min-width: 1280px) {}
